@@ -1,32 +1,38 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Garv" width="100%">
+<img src="assets/banner.svg" alt="Garv: a ball rolls through seven stations, one per project" width="100%">
 
 **B.E. CSE student at Chandigarh University (2025-2029) · I build hackathon projects you can open and try**
 
 [![OptiTrack live](https://img.shields.io/badge/OptiTrack-live_demo-d6336c?style=for-the-badge)](https://optitrack-red-demo.vercel.app)
-[![Orbital Safety live](https://img.shields.io/badge/Orbital_Safety-live_demo-0b7285?style=for-the-badge)](https://optitrack-one-hack.vercel.app)
+[![SAARTHI live](https://img.shields.io/badge/SAARTHI-live-d9730d?style=for-the-badge)](https://saarthi-rouge.vercel.app)
+[![Doodle Flight Lab live](https://img.shields.io/badge/Doodle_Flight_Lab-live-c2255c?style=for-the-badge)](https://doodle-flight-lab.vercel.app)
 [![OptiTrack video](https://img.shields.io/badge/OptiTrack-video-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=LubwZ2suXzw)
 
 </div>
 
-## About
+## At a glance
 
-- I am a B.E. CSE student at Chandigarh University (2025-2029) and I build hackathon projects.
-- 2nd place for PokéSeek at TRYST'26 (IIT Delhi technical fest) as part of Team Codemon. I built Team Codemon's bot.
-- Certifications: Microsoft Azure Fundamentals (AZ-900) and Azure AI Fundamentals (AI-900).
-- How I work: I label what is simulated and what is measured, in every README.
+| | |
+|---|---|
+| **Studying** | B.E. Computer Science & Engineering, Chandigarh University (2025-2029) |
+| **Builds** | Computer-vision tracking, AI tools and simulations, each with a live demo or runnable code |
+| **Competitions** | 2nd place, PokéSeek, TRYST'26 (IIT Delhi technical fest), as part of Team Codemon. I built the team's bot. |
+| **Certifications** | Microsoft Azure Fundamentals (AZ-900) · Azure AI Fundamentals (AI-900) |
 
-## Featured projects
+> [!NOTE]
+> **How I work:** every number in my READMEs is labelled as simulated, measured or not verified, and simulations are never presented as hardware results.
 
-| Project | What it is | Links |
-|---|---|---|
-| **OptiTrack** | Adaptive laser-beacon tracking for mobile free-space optical links, with a Python/ESP32 gimbal backend. Built for ISRO's SIH 2026 problem statement SIH26169 (prototype). | [Live](https://optitrack-red-demo.vercel.app) · [Repo](https://github.com/chananagarv95-netizen/optitrack-sih26169-complete) · [Video](https://www.youtube.com/watch?v=LubwZ2suXzw) |
-| **Orbital Safety** | A frontend whose VERIFIED SAFE label only shows when a backend gate allows it. | [Live](https://optitrack-one-hack.vercel.app) · [Repo](https://github.com/chananagarv95-netizen/orbital-safety-one-hack) |
-| **gpu-relay** | Run jobs on a friend's GPU laptop after they press Enter. | [Repo](https://github.com/chananagarv95-netizen/gpu-relay) |
-| **SAARTHI** | React + Node/Express app using the Groq API. | [Live](https://saarthi-rouge.vercel.app) · [Repo](https://github.com/chananagarv95-netizen/saarthi) |
-| **PRProof** | Verifiable AI code review anchored on Ethereum Sepolia. | [Repo](https://github.com/chananagarv95-netizen/PRProof) |
-| **Doodle Flight Lab** | Sketch-style 3D UAV simulation in the browser. | [Live](https://doodle-flight-lab.vercel.app) · [Repo](https://github.com/chananagarv95-netizen/doodle-flight-lab) |
+## Projects
+
+Click a card to open the repo. Each project has its own look.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/optitrack-sih26169-complete"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/optitrack-sih26169-complete/main/docs/banner.svg" alt="OptiTrack" width="100%"></a><br><b>OptiTrack</b><br>A phone camera on a gimbal follows a laser beacon so moving devices keep an optical link aligned. Built for ISRO's SIH 2026 problem SIH26169 (prototype).<br>[Repo](https://github.com/chananagarv95-netizen/optitrack-sih26169-complete) · [Live demo](https://optitrack-red-demo.vercel.app) · [Video](https://www.youtube.com/watch?v=LubwZ2suXzw)</td><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/orbital-safety-one-hack"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/orbital-safety-one-hack/main/docs/img/hero.svg" alt="Orbital Safety" width="100%"></a><br><b>Orbital Safety</b><br>Space-debris screening frontend where the VERIFIED SAFE label only appears when a backend decision gate allows it.<br>[Repo](https://github.com/chananagarv95-netizen/orbital-safety-one-hack)</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/saarthi"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/saarthi/main/docs/hero.svg" alt="SAARTHI" width="100%"></a><br><b>SAARTHI</b><br>Multilingual assistant that guides people through government services with verified links. Independent project, not affiliated with the Government of India.<br>[Repo](https://github.com/chananagarv95-netizen/saarthi) · [Live](https://saarthi-rouge.vercel.app)</td><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/PRProof"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/PRProof/main/docs/img/hero.svg" alt="PRProof" width="100%"></a><br><b>PRProof</b><br>Two AI models review the same pull request; a plain program reports where they disagree; the result is hashed and anchored on Ethereum Sepolia.<br>[Repo](https://github.com/chananagarv95-netizen/PRProof)</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/gpu-relay"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/gpu-relay/main/docs/relay-hero.svg" alt="gpu-relay" width="100%"></a><br><b>gpu-relay</b><br>Run your project on a friend's GPU laptop. Nothing runs until they press Enter.<br>[Repo](https://github.com/chananagarv95-netizen/gpu-relay)</td><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/doodle-flight-lab"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/doodle-flight-lab/main/docs/hero.svg" alt="Doodle Flight Lab" width="100%"></a><br><b>Doodle Flight Lab</b><br>Sketch-style 3D drone simulation that runs in the browser.<br>[Repo](https://github.com/chananagarv95-netizen/doodle-flight-lab) · [Live](https://doodle-flight-lab.vercel.app)</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/chananagarv95-netizen/-StudyGuardian-AI"><img src="https://raw.githubusercontent.com/chananagarv95-netizen/-StudyGuardian-AI/main/docs/img/hero.svg" alt="StudyGuardian AI" width="100%"></a><br><b>StudyGuardian AI</b><br>Parent and child Android apps for study-time awareness (Flutter + Firebase). v0.5.0, in development.<br>[Repo](https://github.com/chananagarv95-netizen/-StudyGuardian-AI)</td><td></td></tr>
+</table>
 
 ## How OptiTrack works
 
@@ -44,6 +50,8 @@ flowchart LR
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
